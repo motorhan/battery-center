@@ -37,7 +37,7 @@ Günlük kullanımda telefon, tablet, dizüstü bilgisayar, kulaklık, saat, kal
 
 | Platform | Kapsam |
 |---|---|
-| **Windows** | Masaüstü uygulaması, çerçevesiz masaüstü widget'ı, sistem tepsisi, Bluetooth & AJAZZ HID okuyucu |
+| **Windows** | Masaüstü uygulaması, çerçevesiz masaüstü widget'ı, sistem tepsisi, Bluetooth  |
 | **macOS** | Masaüstü uygulaması, `pmset` ve Bluetooth pil okuyucu |
 | **iOS & iPadOS** | Mobil uygulama ve bulut senkronizasyonu |
 | **Android** | Mobil uygulama ve ana ekran widget'ı |
