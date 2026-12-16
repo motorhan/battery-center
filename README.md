@@ -20,7 +20,6 @@ Günlük kullanımda telefon, tablet, dizüstü bilgisayar, kulaklık, saat, kal
 - **Android:** Telefon, tablet ve ana ekran widget'ı (arka plan güncelleme destekli)
 - **Kablosuz Aksesuarlar & HID Sürücü Desteği:**
   - Bluetooth kulaklık, klavye ve fareler (yinelenen Hands-Free/A2DP girdilerini akıllı birleştirme)
-  - AJAZZ kablosuz oyuncu fareleri (`AJ139`, `AJ159`, `AJ179` serileri) için harici sürücü gerektirmeyen doğrudan Windows HID pil ve şarj durumu okuma
 
 ### Gerçek Zamanlı Senkronizasyon & Çevrimdışı Çalışma
 - **Canlı Bulut Akışı:** Server-Sent Events (SSE) ile tüm cihazlarda anlık pil yüzdesi ve şarj durumu güncellemesi
